@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Employee Performance Management System project proposal and HR review portal.">
+<title>EPMS | Project Proposal & HR Review</title>
+<style>
+:root{--navy:#102746;--navy2:#173a63;--blue:#2563eb;--cyan:#dff3fb;--ink:#182638;--muted:#637286;--line:#e3eaf1;--bg:#f5f8fc;--white:#fff;--green:#16845b;--amber:#a56812;--shadow:0 18px 50px rgba(16,39,70,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 40px));margin:auto}.topbar{background:#0b1d34;color:#dce7f4;font-size:13px}.topbar .container{display:flex;justify-content:space-between;padding:9px 0;gap:12px}.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.navin{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy);letter-spacing:.02em}.brandmark{width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,#2563eb,#0e7490);display:grid;place-items:center;color:white;font-weight:900}.navlinks{display:flex;gap:22px;font-size:13px;color:#536276;font-weight:650}.navlinks a:hover{color:var(--blue)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:10px;padding:12px 17px;font-weight:750;font-size:14px;cursor:pointer;transition:.2s}.nav-cta,.btn-primary{background:var(--blue);color:#fff;box-shadow:0 8px 20px rgba(37,99,235,.18)}.btn-primary:hover,.nav-cta:hover{background:#1d4ed8;transform:translateY(-1px)}.btn-light{background:#eef4fb;color:var(--navy)}.hero{background:radial-gradient(circle at 82% 25%,rgba(58,158,190,.27),transparent 30%),linear-gradient(120deg,#0c203a,#173e68 68%,#14506c);color:white;padding:78px 0 72px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:55px;align-items:center}.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:#a8d8e9}.hero h1{font-size:clamp(38px,5vw,60px);line-height:1.08;letter-spacing:-.04em;margin:18px 0}.hero p{font-size:17px;color:#d4e1ef;max-width:620px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero .btn-light{background:rgba(255,255,255,.12);color:white;border:1px solid rgba(255,255,255,.24)}.hero-note{font-size:12px;color:#afc4d9;margin-top:18px}.hero-art{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.17);padding:18px;border-radius:22px;box-shadow:0 30px 70px rgba(0,0,0,.18);transform:rotate(1deg)}.mock-window{background:#fff;border-radius:14px;color:var(--ink);padding:18px}.mock-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px;font-size:12px;font-weight:800}.dots{display:flex;gap:5px}.dots i{width:7px;height:7px;border-radius:50%;background:#cbd5e1}.mock-title{font-size:17px;font-weight:800;margin:16px 0 12px}.metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.metric{background:#f2f6fb;border-radius:10px;padding:12px}.metric strong{display:block;font-size:19px;color:var(--navy)}.metric span{font-size:10px;color:var(--muted)}.bars{display:grid;gap:9px;margin-top:18px}.barrow{display:grid;grid-template-columns:76px 1fr 28px;gap:8px;align-items:center;font-size:10px;color:var(--muted)}.bar{height:8px;background:#e9eff6;border-radius:20px;overflow:hidden}.bar b{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#2563eb,#2aa6a1)}.section{padding:76px 0}.section.white{background:#fff}.section-head{max-width:720px;margin-bottom:32px}.kicker{font-size:12px;text-transform:uppercase;letter-spacing:.14em;font-weight:850;color:var(--blue)}h2{font-size:clamp(28px,3vw,39px);letter-spacing:-.03em;line-height:1.15;color:var(--navy);margin:10px 0 13px}.lead{color:var(--muted);font-size:16px;margin:0}.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:23px;box-shadow:var(--shadow)}.card-icon{width:42px;height:42px;border-radius:12px;background:#eaf2ff;color:var(--blue);display:grid;place-items:center;font-size:20px;margin-bottom:14px}.card h3{margin:0 0 8px;color:var(--navy);font-size:17px}.card p{margin:0;color:var(--muted);font-size:14px}.tag{display:inline-flex;background:#eaf5ff;color:#1d5aa6;border-radius:100px;padding:5px 10px;font-size:11px;font-weight:800;margin-bottom:12px}.callout{background:#edf6fb;border:1px solid #d7eaf3;border-radius:16px;padding:20px 22px;color:#31506a}.org{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:24px}.orgbox{background:white;border:1px solid #dbe5ef;border-radius:12px;padding:14px 18px;min-width:150px;text-align:center;font-weight:750;color:var(--navy);box-shadow:0 6px 18px rgba(16,39,70,.05)}.orgbox small{display:block;color:var(--muted);font-size:11px;font-weight:500}.arrow{color:#7b91a9;font-size:20px}.pill-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.pill{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 12px;font-size:13px;font-weight:700;color:#43546a}.rating{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:22px}.rate{border-radius:14px;padding:17px 12px;background:#fff;border:1px solid var(--line);text-align:center}.rate b{font-size:28px;color:var(--blue);display:block}.rate strong{display:block;font-size:12px;color:var(--navy);margin:4px 0}.rate span{font-size:11px;color:var(--muted)}.rate:nth-child(1){border-top:4px solid #16845b}.rate:nth-child(2){border-top:4px solid #4b9b72}.rate:nth-child(3){border-top:4px solid #d2a23b}.rate:nth-child(4){border-top:4px solid #d17a35}.rate:nth-child(5){border-top:4px solid #c24d54}.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:25px}.step{background:white;border:1px solid var(--line);border-radius:14px;padding:17px;position:relative}.step .num{width:28px;height:28px;border-radius:9px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;font-size:12px;margin-bottom:12px}.step b{display:block;color:var(--navy);font-size:14px}.step p{font-size:12px;color:var(--muted);margin:6px 0 0}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:14px;background:white}table{width:100%;border-collapse:collapse;min-width:620px}th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);font-size:13px}th{background:#f2f6fb;color:var(--navy);font-size:12px;text-transform:uppercase;letter-spacing:.05em}td{color:#536276}tr:last-child td{border-bottom:0}.label{font-size:11px;font-weight:850;text-transform:uppercase;letter-spacing:.08em;color:var(--blue)}.approval{background:linear-gradient(135deg,#102746,#174b70);color:#fff}.approval h2{color:white}.approval .lead{color:#c8d8e7}.approval-panel{background:#fff;color:var(--ink);border-radius:18px;padding:28px;box-shadow:0 20px 55px rgba(0,0,0,.18)}.approval-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.checklist{display:grid;gap:12px}.check{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:#405166}.check input{margin-top:4px;accent-color:var(--blue);width:16px;height:16px}.field{display:grid;gap:6px;margin-bottom:14px}.field label{font-size:12px;font-weight:800;color:#43546a}.field input,.field textarea,.field select{width:100%;border:1px solid #d7e0e9;border-radius:9px;padding:12px 13px;font:inherit;font-size:14px;color:var(--ink);background:white}.field textarea{min-height:116px;resize:vertical}.field input:focus,.field textarea:focus,.field select:focus{outline:3px solid #dbeafe;border-color:#75a7f8}.required{color:#c2414b}.form-note{font-size:11px;color:#6b7b8d;line-height:1.5}.submit-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:16px}.status{font-size:12px;color:var(--green);font-weight:700}.footer{background:#0b1d34;color:#b6c7d9;padding:28px 0;font-size:12px}.footer .container{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.disclaimer{font-size:12px;color:#6a7a8d;margin-top:16px}.mobile-menu{display:none}
+@media(max-width:850px){.navlinks{display:none}.mobile-menu{display:inline-flex}.hero-grid{grid-template-columns:1fr;gap:32px}.hero-art{max-width:560px}.grid-3{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr 1fr}.approval-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.container{width:min(100% - 28px,1160px)}.topbar .container{font-size:11px}.navin{height:62px}.nav-cta{padding:10px 12px;font-size:12px}.hero{padding:55px 0}.hero h1{font-size:39px}.section{padding:55px 0}.grid-3{grid-template-columns:1fr}.rating{grid-template-columns:repeat(2,1fr)}.rating .rate:last-child{grid-column:span 2}.flow{grid-template-columns:1fr}.approval-panel{padding:19px}.metric-grid{grid-template-columns:1fr 1fr 1fr}.metric{padding:9px}.metric strong{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="container"><span>PROJECT PROPOSAL • HR REVIEW PORTAL</span><span>Concept draft for discussion and approval</span></div></div>
+<header class="nav"><div class="container navin">
+  <a class="brand" href="#home"><span class="brandmark">E</span><span>EPMS <small style="display:block;font-size:10px;color:#718096;font-weight:650;letter-spacing:.12em">PROJECT PROPOSAL</small></span></a>
+  <nav class="navlinks"><a href="#overview">Overview</a><a href="#framework">Performance</a><a href="#process">Process</a><a href="#recommendations">Recommendations</a><a href="#approval">HR Approval</a></nav>
+  <a class="nav-cta" href="#approval">Review proposal ↗</a>
+</div></header>
+
+<main id="home">
+<section class="hero"><div class="container hero-grid">
+  <div>
+    <div class="eyebrow">A structured approach to employee performance</div>
+    <h1>Employee Performance Management System</h1>
+    <p>A proposed digital platform to bring employee goals, performance reviews, improvement contributions and management reporting into one organized process.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="#overview">Explore the proposal</a><a class="btn btn-light" href="#approval">Go to HR review</a></div>
+    <div class="hero-note">Prepared for HR review • Requirements and recommendations are clearly distinguished</div>
+  </div>
+  <div class="hero-art" aria-label="Illustrative performance dashboard preview">
+    <div class="mock-window">
+      <div class="mock-head"><span>PERFORMANCE OVERVIEW</span><span class="dots"><i></i><i></i><i></i></span></div>
+      <div class="mock-title">Illustrative HR dashboard</div>
+      <div class="metric-grid"><div class="metric"><strong>20k–50k</strong><span>Potential employees</span></div><div class="metric"><strong>Quarterly</strong><span>Review cycle</span></div><div class="metric"><strong>1–5</strong><span>Rating scale</span></div></div>
+      <div class="bars">
+        <div class="barrow"><span>Output</span><div class="bar"><b style="width:86%"></b></div><span>86%</span></div>
+        <div class="barrow"><span>Quality</span><div class="bar"><b style="width:78%"></b></div><span>78%</span></div>
+        <div class="barrow"><span>Safety</span><div class="bar"><b style="width:94%"></b></div><span>94%</span></div>
+        <div class="barrow"><span>Cost</span><div class="bar"><b style="width:72%"></b></div><span>72%</span></div>
+      </div>
+      <p style="font-size:10px;color:#8a98a8;margin:15px 0 0">Illustrative values only — not actual employee data or approved scoring.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="section white" id="overview"><div class="container">
+  <div class="section-head"><div class="kicker">01 / Project overview</div><h2>One consistent process across the organization</h2><p class="lead">The proposed EPMS is intended to support a large, multi-branch organization with a common framework while allowing performance expectations to reflect different roles and teams.</p></div>
+  <div class="grid-3">
+    <article class="card"><div class="card-icon">◎</div><h3>Consistent evaluations</h3><p>Use an agreed rating framework, review schedule and documented evaluation process across branches and departments.</p></article>
+    <article class="card"><div class="card-icon">▤</div><h3>Clear performance records</h3><p>Keep targets, review outcomes, feedback and improvement actions in a structured employee history.</p></article>
+    <article class="card"><div class="card-icon">↗</div><h3>Useful management insight</h3><p>Provide authorized leaders with summaries and trends to support decisions and improvement planning.</p></article>
+  </div>
+  <div class="callout" style="margin-top:22px"><strong>Planning assumption:</strong> The initial scale discussed is approximately 20,000–50,000 employees. This is a design consideration, not a confirmed final user count or system capacity commitment.</div>
+  <h3 style="color:var(--navy);margin:30px 0 8px">Proposed organization hierarchy</h3>
+  <div class="org"><div class="orgbox">Organization<small>Overall administration</small></div><span class="arrow">→</span><div class="orgbox">Branches<small>Multiple locations</small></div><span class="arrow">→</span><div class="orgbox">Departments<small>Functional units</small></div><span class="arrow">→</span><div class="orgbox">Teams<small>Work groups</small></div><span class="arrow">→</span><div class="orgbox">Employees<small>Individual records</small></div></div>
+</div></section>
+
+<section class="section" id="framework"><div class="container">
+  <div class="section-head"><div class="kicker">02 / Performance framework</div><h2>Evaluate the work that matters</h2><p class="lead">The following items were supplied as HR performance requirements. Their exact definitions, applicability and measurement methods should be confirmed before implementation.</p></div>
+  <span class="tag">HR-PROVIDED REQUIREMENTS</span>
+  <div class="grid-3">
+    <article class="card"><h3>Productivity & delivery</h3><p>Productivity / Target Achievement; On-Time Job Completion; OUTPUT.</p></article>
+    <article class="card"><h3>Quality & control</h3><p>Quality & Rework Control; QUALITY; Material Utilization & Cost Control; COST.</p></article>
+    <article class="card"><h3>Safety & equipment</h3><p>Safety & PPE Compliance; SAFETY; Machine / Tool Handling.</p></article>
+    <article class="card"><h3>Skills & improvement</h3><p>Technical Skill; Improvement / Kaizen Contribution; whether Kaizen was given or not.</p></article>
+    <article class="card"><h3>Ownership</h3><p>Initiative / Problem Solving.</p></article>
+    <article class="card"><h3>Workplace conduct</h3><p>BEHAVIOUR and the relevant role-specific behavioural expectations.</p></article>
+  </div>
+  <div class="callout" style="margin-top:22px"><strong>Important design point:</strong> Some items may overlap (for example, Quality and QUALITY, or Safety and SAFETY). HR should decide whether these are separate measures, summary categories or labels for the same measure.</div>
+  <h3 style="color:var(--navy);margin:35px 0 5px">HR-provided rating scale</h3>
+  <p class="lead" style="font-size:14px">The percentage bands and descriptions below reflect the scale provided for this proposal.</p>
+  <div class="rating">
+    <div class="rate"><b>5</b><strong>Exceptional</strong><span>90–100%</span></div>
+    <div class="rate"><b>4</b><strong>Exceeds Expectations</strong><span>80–89%</span></div>
+    <div class="rate"><b>3</b><strong>Meets Expectations</strong><span>70–79%</span></div>
+    <div class="rate"><b>2</b><strong>Needs Improvement</strong><span>60–69%</span></div>
+    <div class="rate"><b>1</b><strong>Unsatisfactory</strong><span>Below 60%</span></div>
+  </div>
+  <p class="disclaimer">The percentage-to-rating calculation, treatment of boundary values and evidence required for each rating must be approved by HR. No overall score formula or KPI weightage is assumed in this proposal.</p>
+</div></section>
+
+<section class="section white" id="process"><div class="container">
+  <div class="section-head"><div class="kicker">03 / Proposed process</div><h2>From targets to review and follow-up</h2><p class="lead">A proposed end-to-end workflow. Exact responsibilities, approval stages and dates are subject to HR confirmation.</p></div>
+  <div class="flow">
+    <div class="step"><div class="num">01</div><b>Maintain employee records</b><p>Organize employee information by branch, department and team, using approved source data.</p></div>
+    <div class="step"><div class="num">02</div><b>Set goals and targets</b><p>Assign role-relevant KPIs, targets, measurement periods and evidence expectations.</p></div>
+    <div class="step"><div class="num">03</div><b>Conduct reviews</b><p>Complete quarterly reviews and an annual evaluation using the HR-approved framework.</p></div>
+    <div class="step"><div class="num">04</div><b>Approve and improve</b><p>Record feedback, reviewer decisions, development actions and improvement contributions.</p></div>
+  </div>
+  <div class="grid-3" style="margin-top:24px">
+    <article class="card"><span class="tag">REVIEW CYCLE</span><h3>Quarterly appraisal</h3><p>Capture progress during the year, discuss performance and document corrective or development actions.</p></article>
+    <article class="card"><span class="tag">REVIEW CYCLE</span><h3>Annual appraisal</h3><p>Provide a year-end view. HR must decide whether the annual result uses quarterly results, a separate assessment or a combination.</p></article>
+    <article class="card"><span class="tag">IMPROVEMENT</span><h3>Kaizen tracking</h3><p>Record whether an improvement was submitted, its description, review status and any approved impact measure.</p></article>
+  </div>
+</div></section>
+
+<section class="section" id="roles"><div class="container">
+  <div class="section-head"><div class="kicker">04 / People and access</div><h2>Information should reach the right people</h2><p class="lead">A role-based permission model is recommended so users can access only the information needed for their responsibilities.</p></div>
+  <div class="table-wrap"><table><thead><tr><th>Role</th><th>Possible responsibility</th><th>Access principle</th></tr></thead><tbody>
+    <tr><td>Employee</td><td>View own goals, reviews and feedback; provide self-review if enabled.</td><td>Own records only</td></tr>
+    <tr><td>Team leader / Supervisor</td><td>Set or monitor team targets and submit employee reviews.</td><td>Assigned team</td></tr>
+    <tr><td>Department / Branch manager</td><td>Review team outcomes and monitor completion.</td><td>Assigned organization scope</td></tr>
+    <tr><td>HR</td><td>Manage framework, review cycles, records, policy and reports.</td><td>Authorized HR scope</td></tr>
+    <tr><td>System administrator</td><td>Manage technical configuration, accounts and system operations.</td><td>Administrative access, audited</td></tr>
+  </tbody></table></div>
+  <p class="disclaimer">Final role names, approval authority, data visibility and login method (organization email, employee ID or single sign-on) require IT and HR approval.</p>
+</div></section>
+
+<section class="section white" id="reports"><div class="container">
+  <div class="section-head"><div class="kicker">05 / Reporting concept</div><h2>Make performance information easier to understand</h2><p class="lead">Illustrative reporting ideas for discussion. Figures shown below are sample visuals only and do not represent real organizational results.</p></div>
+  <div class="grid-3">
+    <article class="card"><div class="label">Dashboard idea</div><h3>Review completion</h3><div style="font-size:35px;color:var(--navy);font-weight:850;margin:10px 0">82%</div><div class="bar"><b style="width:82%"></b></div><p style="margin-top:12px">Track submitted, pending and approved appraisals by review cycle.</p></article>
+    <article class="card"><div class="label">Dashboard idea</div><h3>Rating distribution</h3><div style="display:flex;align-items:end;gap:9px;height:74px;margin:12px 0"><i style="height:30%;background:#93b8ec;flex:1;border-radius:5px 5px 0 0"></i><i style="height:55%;background:#6c9fe2;flex:1;border-radius:5px 5px 0 0"></i><i style="height:80%;background:#3479d2;flex:1;border-radius:5px 5px 0 0"></i><i style="height:48%;background:#1f5aa5;flex:1;border-radius:5px 5px 0 0"></i><i style="height:20%;background:#143b70;flex:1;border-radius:5px 5px 0 0"></i></div><p>Review rating patterns by approved organizational scope.</p></article>
+    <article class="card"><div class="label">Dashboard idea</div><h3>Improvement actions</h3><div style="display:flex;gap:8px;flex-wrap:wrap;margin:14px 0"><span class="tag">Submitted</span><span class="tag" style="background:#e8f6ef;color:#16845b">Reviewed</span><span class="tag" style="background:#fff3df;color:#a56812">In progress</span></div><p>Monitor Kaizen contributions, action owners and follow-up status.</p></article>
+  </div>
+</div></section>
+
+<section class="section" id="recommendations"><div class="container">
+  <div class="section-head"><div class="kicker">06 / Recommendations for HR consideration</div><h2>Decisions to make before development</h2><p class="lead">These are proposed design considerations, not approved requirements. HR and IT should accept, change or reject them.</p></div>
+  <div class="table-wrap"><table><thead><tr><th>Topic</th><th>Recommendation / decision needed</th></tr></thead><tbody>
+    <tr><td>KPI definitions</td><td>Define formula, unit, data source, owner and target for every applicable KPI.</td></tr>
+    <tr><td>Weightages</td><td>Approve whether categories carry different weights. Do not use illustrative weights as final policy.</td></tr>
+    <tr><td>Annual score</td><td>Decide how quarterly reviews contribute to the annual evaluation.</td></tr>
+    <tr><td>Role-specific criteria</td><td>Define which KPIs apply to each job family, department and employee group.</td></tr>
+    <tr><td>Review workflow</td><td>Confirm self-review, supervisor review, manager review, HR moderation and final approval stages.</td></tr>
+    <tr><td>Data import</td><td>Validate the existing Excel employee data, unique employee IDs and data ownership before migration.</td></tr>
+    <tr><td>Audit and privacy</td><td>Define retention, access logs, correction process, backup and privacy requirements with IT.</td></tr>
+  </tbody></table></div>
+</div></section>
+
+<section class="section approval" id="approval"><div class="container">
+  <div class="section-head"><div class="kicker" style="color:#a9ddec">07 / HR review and approval</div><h2>Help us confirm the project direction</h2><p class="lead">Please review the proposal and record your decision. Your comments will help us refine the scope before implementation planning.</p></div>
+  <div class="approval-panel">
+    <form id="hrForm" action="https://formsubmit.co/thamo.kumarasamy@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="EPMS Proposal - HR Review Submission">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="true">
+      <input type="hidden" name="Proposal version" value="EPMS Proposal Draft 1.0">
+      <div class="approval-grid">
+        <div>
+          <div class="label">A. Requirement confirmation</div>
+          <h3 style="color:var(--navy);margin:6px 0 14px">Please review each item</h3>
+          <div class="checklist">
+            <label class="check"><input type="checkbox" name="Confirmed - employee and organization structure" value="Yes"> Employee and organization structure (branch, department, team)</label>
+            <label class="check"><input type="checkbox" name="Confirmed - HR performance criteria" value="Yes"> HR-provided performance criteria</label>
+            <label class="check"><input type="checkbox" name="Confirmed - rating scale" value="Yes"> HR-provided 1–5 rating scale</label>
+            <label class="check"><input type="checkbox" name="Confirmed - quarterly and annual reviews" value="Yes"> Quarterly and annual review cycles</label>
+            <label class="check"><input type="checkbox" name="Confirmed - Kaizen tracking" value="Yes"> Kaizen / improvement contribution tracking</label>
+            <label class="check"><input type="checkbox" name="Confirmed - reports and dashboards" value="Yes"> Dashboards and reporting concept</label>
+          </div>
+          <p class="form-note">Check an item to indicate it has been reviewed and is acceptable as currently described. Leave unchecked if clarification or changes are needed.</p>
+        </div>
+        <div>
+          <div class="label">B. HR decision</div>
+          <h3 style="color:var(--navy);margin:6px 0 14px">Overall proposal status</h3>
+          <div class="field"><label for="decision">Select your decision <span class="required">*</span></label><select id="decision" name="HR decision" required><option value="">Choose a decision</option><option>Approved</option><option>Approved with comments</option><option>Needs revision</option><option>Not approved</option></select></div>
+          <div class="field"><label for="reviewer">Reviewer name <span class="required">*</span></label><input id="reviewer" name="Reviewer name" required autocomplete="name" placeholder="Enter your full name"></div>
+          <div class="field"><label for="email">Official email <span class="required">*</span></label><input id="email" name="Reviewer email" type="email" required autocomplete="email" placeholder="name@company.com"></div>
+          <div class="field"><label for="comments">Comments / required changes</label><textarea id="comments" name="HR comments" placeholder="Share corrections, missing requirements, decisions or suggestions..."></textarea></div>
+        </div>
+      </div>
+      <div class="callout" style="margin-top:12px;font-size:12px"><strong>Before submitting:</strong> Please do not enter confidential employee-level information in this proposal form. This form is intended for project-scope feedback only.</div>
+      <div class="submit-row"><button class="btn btn-primary" type="submit">Submit HR review →</button><span class="form-note">Submission will be sent through the configured form service after setup.</span></div>
+      <p id="formMessage" class="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+  <p class="disclaimer" style="color:#c5d5e4">Submitting this form records a review of the proposal scope. It is not a legally binding electronic signature or final organizational authorization unless your company separately approves that process.</p>
+</div></section>
+</main>
+<footer class="footer"><div class="container"><span>EPMS Project Proposal • Draft for HR discussion</span><span>Prepared for review — final scope subject to HR and IT approval</span></div></footer>
+<script>
+document.getElementById('hrForm').addEventListener('submit', function(e){
+  const action=this.getAttribute('action')||'';
+  if(action.includes('YOUR_EMAIL_ADDRESS')){
+    e.preventDefault();
+    const msg=document.getElementById('formMessage');
+    msg.style.color='#b45309';
+    msg.textContent='Setup required: replace YOUR_EMAIL_ADDRESS in the form action with the notification email address, then activate the form service before publishing.';
+  }
+});
+</script>
+</body>
+</html>
